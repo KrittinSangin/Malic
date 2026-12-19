@@ -1,3 +1,3 @@
 {
-"CommandMount":"/bin/bash whoami"
+"CommandMount":"/bin/whoami"
 }
