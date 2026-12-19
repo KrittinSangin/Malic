@@ -1,2 +1,3 @@
-#!/usr/bin/bash
-whoami
+{
+"CommandMount":"/bin/bash whoami"
+}
